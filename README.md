@@ -1,6 +1,6 @@
 # Neovim Setup Guide
 
-Your Neovim is now configured like VS Code. This guide covers everything from the basics to all the new features.
+Learning neovim
 
 ---
 
