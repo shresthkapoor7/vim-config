@@ -2,6 +2,9 @@
 
 Learning neovim
 
+![Grep](screenshots/1.jpg)
+![Terminal](screenshots/2.jpg)
+
 ---
 
 ## Table of Contents
