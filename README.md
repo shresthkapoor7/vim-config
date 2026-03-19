@@ -512,6 +512,25 @@ This works with other prefixes too — press `g` and wait to see all `g` keymaps
 
 ---
 
+## Restoring from This Repo
+
+If you break something and need to reset to the last known-good config:
+
+```bash
+cd ~/code/vim-config
+./restore.sh
+```
+
+What it does:
+1. Copies all config files from this repo into a temp directory first
+2. If that succeeds, backs up your current `~/.config/nvim` to `~/.config/nvim.bak.<timestamp>`
+3. Swaps the temp directory in as the new `~/.config/nvim`
+4. If anything goes wrong during the copy, your existing config is left untouched
+
+After running it, open nvim — Lazy will sync plugins automatically.
+
+---
+
 ## Config Location
 
 All config files live at `~/.config/nvim/`. The structure:
