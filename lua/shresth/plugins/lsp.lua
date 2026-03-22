@@ -143,6 +143,26 @@ return {
     end,
   },
 
+  -- AI inline autocomplete (ghost text)
+  {
+    "supermaven-inc/supermaven-nvim",
+    event = "InsertEnter",
+    config = function()
+      require("supermaven-nvim").setup({
+        keymaps = {
+          accept_suggestion = "<Tab>", -- falls through from cmp when menu is closed
+          clear_suggestion = "<C-]>",
+          accept_word = "<C-l>",       -- default <C-f> conflicts with cmp scroll_docs
+        },
+        ignore_filetypes = { "TelescopePrompt" },
+        color = {
+          suggestion_color = "#ffffff",
+          cterm = 244,
+        },
+      })
+    end,
+  },
+
   -- LSP configuration using nvim 0.11 native API (vim.lsp.config)
   {
     "neovim/nvim-lspconfig",
